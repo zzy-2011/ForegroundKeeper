@@ -1,0 +1,47 @@
+# Build output
+build/
+bin/
+*.exe
+*.dll
+*.obj
+*.o
+*.pdb
+*.ilk
+*.exp
+*.lib
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cmake
+
+# Visual Studio
+.vs/
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+x64/
+x86/
+Debug/
+Release/
+
+# NSSM (Windows Service Manager)
+nssm.exe
+
+# Temp
+*.tmp
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Output
+ForegroundKeeper.exe
+ForegroundKeeperHook.dll
